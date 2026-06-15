@@ -16,7 +16,7 @@ Programming Languages
 
 • Python
 • SQL
-• Java
+
 
 Frameworks & Technologies
 
